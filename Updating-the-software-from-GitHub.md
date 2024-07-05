@@ -20,3 +20,9 @@ If you want to use any new parameters.
 * Exit the program to save the new parameter file contents.
 * You can now edit the parameter file on disc.
 * Restart the program to take your new values into use.
+
+If you want to take new target data files into use.
+* Copy the _data_ folder from the new folder into the existing pilomar folder. Overwrite any files that already exist there.
+
+If the version needs additional packages installing.
+* You can run the latest build scripts from the _scripts_ folder again.

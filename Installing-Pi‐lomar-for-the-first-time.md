@@ -1,15 +1,25 @@
 # Operating system image
 Pi-lomar works on a Raspberry Pi 4B with at least 2GB of memory. More memory helps. Use a 32GB micro SD card because Pi-lomar creates a lot of data. The Pi-lomar software uses several Python packages, most of them are already installed with a standard Raspberry Pi build, but it needs a few special items adding.
 
-You need to follow the regular installation process for the operating system from the Raspberry Pi website. Pi-lomar does not yet work on the latest Bullseye OS, you must use the last Buster image instead. Install the full desktop version.
+You need to follow the regular installation process for the operating system from the Raspberry Pi website. 
 
-The specified OS image is no longer available via the Raspberry Pi imager. You can access the Raspberry Pi archive to find a copy of many earlier OS images.
+### On Raspberry Pi 4 & 5
+
+On Raspberry Pi model 4 and 5 computers you can use the latest BOOKWORM 64bit operating system. 
+
+### On Raspberry Pi 3
+
+On Raspberry Pi model 3 computers you must use the older BUSTER 32 bit operating system. 
+
+The BUSTER OS image is no longer available via the Raspberry Pi imager. You can access the Raspberry Pi archive to find a copy of many earlier OS images.
 
 https://downloads.raspberrypi.org/raspios_armhf/images/
 
 I recommend using the 2021-05-07 image as it is the latest Buster image available.
 
 The [Raspberry Pi](https://www.raspberrypi.com/software/) website will guide you through the setup.
+
+### When the operating system is installed
 
 You then need to make some simple configuration changes using raspi-config. These enable remote control of the telescope and allow it to communicate with the Tiny2040 microcontroller.
 
@@ -74,6 +84,8 @@ https://circuitpython.org/board/pimoroni_tiny2040/
 I recommend installing this version of circuit python.
 
 2022-02-24T18:08:08.000Z    1.4 MB     adafruit-circuitpython-pimoroni_tiny2040-en_GB-7.2.0.uf2
+
+CircuitPython 8.2 also works. Currently pi-lomar does not work with CircuitPython 9.x.
 
 When circuit python is installed, copy /home/pi/pilomar/tiny2040/circuitpython/code.py from the Raspberry Pi onto the Tiny2040 and reboot it. The Tiny2040 LED will show PINK for a moment, then should occasionally flash BLUE. This indicates that the software is running and trying to communicate.
 

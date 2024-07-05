@@ -1,5 +1,5 @@
 # Operating system image
-Pi-lomar works on a Raspberry Pi 4B with at least 2GB of memory. More memory helps. Use a 32GB micro SD card because Pi-lomar creates a lot of data. The Pi-lomar software uses several Python packages, most of them are already installed with a standard Raspberry Pi build, but it needs a few special items adding.
+Pi-lomar is designed for a Raspberry Pi 4B with at least 2GB of memory. More memory helps. You can also install Pi-lomar on model 3B and model 5 Raspberry Pis. Use a 32GB micro SD card because Pi-lomar creates a lot of data. The Pi-lomar software uses several Python packages, most of them are already installed with a standard Raspberry Pi build, but it needs a few special items adding.
 
 You need to follow the regular installation process for the operating system from the Raspberry Pi website. 
 

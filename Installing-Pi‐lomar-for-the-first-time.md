@@ -50,8 +50,13 @@ You now have the basic directory structure under /home/pi/pilomar/, this include
 Before proceeding! Always check scripts that you download from the internet! Make sure you are happy that they are safe! The scripts/buildpilomar script will install several other packages that the telescope depends upon. At the command line enter the following commands
 
 `cd /home/pi/pilomar/scripts`
+For older Buster 32bit operating systems use 
 
-`./buildpilomar`
+`./buildpilomar_buster32`
+
+for newer Bookworm 64bit operating systems use
+
+`./buildpilomar_bookworm64`
 
 Monitor the output, it will take several minutes to run. It will install a lot of dependencies and may need help if version conflicts appear in the future. Pi-lomar uses a stable version of Raspbian to minimize that risk!
 

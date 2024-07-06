@@ -24,12 +24,14 @@ The [Raspberry Pi](https://www.raspberrypi.com/software/) website will guide you
 You then need to make some simple configuration changes using raspi-config. These enable remote control of the telescope and allow it to communicate with the Tiny2040 microcontroller.
 
 Set a suitable host name (eg pilomar)
-Enable SSH
-Enable CAMERA
-Enable VNC
-Enable SERIAL PORT
-Disable CONSOLE TO SERIAL PORT
-Pi-lomar runs via a remote session ('headlessly') but it's a good idea to keep the RPi booting to the desktop (this seems to help auto-mount USB memory even though you won't use that desktop session often). Reboot the Raspberry Pi and log in.
+
+* Enable SSH
+* Enable CAMERA
+* Enable VNC
+* Enable SERIAL PORT
+* Disable CONSOLE TO SERIAL PORT
+
+Pi-lomar can run via a remote session ('headlessly') but it's a good idea to keep the RPi auto booting to the desktop (this seems to help auto-mount USB memory too). If you are connecting remotely to the Raspberry Pi I recommend using VNC so that you have the desktop available to you. Reboot the Raspberry Pi and log in.
 
 # Installing the Pi-lomar software
 
